@@ -126,21 +126,17 @@ The workflow does:
 
 ## 📊 Latest Pipeline Run
 
-**Run date:** 2026-12-03  
+**Run date:** 2026-12-04  
 **Data quality status:** ❌ FAIL  
 
 ### Data Quality Summary
 
 Status details:
-- borough contains unexpected values.
+- No rows returned from incremental API pull.
 
 ### Last 7 Days – Volume & Status
 
-| request_date | total_requests | closed_requests | open_requests |
-| --- | --- | --- | --- |
-| 2026-12-02 | 512 | 172 | 340 |
-| 2026-12-01 | 12282 | 4965 | 7317 |
-| 2026-11-30 | 11751 | 5651 | 6100 |
+_No metrics available yet._
 
 ### Charts
 
