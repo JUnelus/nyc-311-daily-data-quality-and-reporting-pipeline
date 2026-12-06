@@ -126,7 +126,7 @@ The workflow does:
 
 ## 📊 Latest Pipeline Run
 
-**Run date:** 2026-12-05  
+**Run date:** 2026-12-06  
 **Data quality status:** ❌ FAIL  
 
 ### Data Quality Summary
@@ -138,8 +138,8 @@ Status details:
 
 | request_date | total_requests | closed_requests | open_requests |
 | --- | --- | --- | --- |
-| 2026-12-03 | 567 | 155 | 412 |
-| 2026-12-02 | 11448 | 4324 | 7124 |
+| 2026-12-04 | 479 | 173 | 306 |
+| 2026-12-03 | 10793 | 4395 | 6398 |
 
 ### Charts
 
