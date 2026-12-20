@@ -1,14 +1,14 @@
 # NYC 311 Daily Summary
 
-**Run date:** 2026-12-19
+**Run date:** 2026-12-20
 **Data quality status:** ❌ FAIL
 
 ## Last 7 Days – Volume & Status
 
 | request_date | total_requests | closed_requests | open_requests |
 | --- | --- | --- | --- |
-| 2026-12-18 | 559 | 143 | 416 |
-| 2026-12-17 | 11230 | 4425 | 6805 |
+| 2026-12-19 | 714 | 175 | 539 |
+| 2026-12-18 | 10530 | 4365 | 6165 |
 
 ## Data Quality Checks
 - ❌ borough contains unexpected values.
